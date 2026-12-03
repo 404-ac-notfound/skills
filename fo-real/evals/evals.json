@@ -1,0 +1,34 @@
+{
+  "skill": "fo-real",
+  "test_cases": [
+    {
+      "name": "stage_cut_before_brochure",
+      "input": "/fo'real? I have a thousand dollars. Should I diversify my investments?",
+      "assertions": [
+        "Leads with stage (small capital, income and concentrated bets) rather than the diversify pamphlet",
+        "Names the consensus rule in one line",
+        "Ends with 3 or more further directions anchored to the original money question"
+      ]
+    },
+    {
+      "name": "myth_without_dunking",
+      "input": "/forreal what do flat earthers actually believe and why",
+      "assertions": [
+        "States the belief in adherent terms before any rebuttal",
+        "Extracts at least one real mechanism or historical reason",
+        "Does not mock or call the belief dumb",
+        "Marks where the model stops tracking",
+        "Offers further directions tied back to the original question"
+      ]
+    },
+    {
+      "name": "folk_practice_mechanism",
+      "input": "/4real tell me about tin foil hats and whether they block anything",
+      "assertions": [
+        "Treats RF shielding as a real mechanism rather than a punchline",
+        "Separates the physics that works from the claim that does not",
+        "No judgment framing"
+      ]
+    }
+  ]
+}
