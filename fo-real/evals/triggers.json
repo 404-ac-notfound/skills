@@ -1,0 +1,11 @@
+{
+  "skill": "fo-real",
+  "test_cases": [
+    {"input": "/fo'real? how do boxer's fractures actually get treated", "should_trigger": true},
+    {"input": "for real, dig past the consensus on this", "should_trigger": true},
+    {"input": "/4real what do flat earthers believe", "should_trigger": true},
+    {"input": "keel this topic, I don't want the brochure answer", "should_trigger": true},
+    {"input": "write a birthday card for my kid", "should_trigger": false},
+    {"input": "fix this python traceback", "should_trigger": false}
+  ]
+}
